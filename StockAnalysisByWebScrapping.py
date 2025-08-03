@@ -5,4 +5,4 @@ url="https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDevel
 data=requests.get(url).text
 soup=BeautifulSoup(data,'html.parser')
 
-netflix_data = pd.DataFrame(columns=["Date", "Open", "High", "Low", "Close", "Volume"])
+netflix_data1 = pd.DataFrame(columns=["Date", "Open", "High", "Low", "Close", "Volume"])
